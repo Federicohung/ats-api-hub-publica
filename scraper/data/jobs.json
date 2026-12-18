@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "schema": "api-aggregator",
-  "updatedAt": "2026-12-18T23:15:46.171277+00:00",
+  "updatedAt": "2026-12-18T23:44:21.334751+00:00",
   "totalJobs": 143,
   "sources": {
     "arbeitnow": 6,
